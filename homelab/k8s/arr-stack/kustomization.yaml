@@ -4,27 +4,27 @@ namespace: arr
 
 images:
   - name: lscr.io/linuxserver/sabnzbd
-    newTag: 5.0.4-ls258
+    newTag: 5.2.0-ls288
   - name: lscr.io/linuxserver/sonarr
-    newTag: 4.0.17.2952-ls313
+    newTag: 4.0.20.3014-ls10
   - name: lscr.io/linuxserver/radarr
-    newTag: 6.2.1.10461-ls305
+    newTag: 7.0.3.10918-ls331
   - name: lscr.io/linuxserver/bazarr
-    newTag: v1.5.6-ls350
+    newTag: v1.6.3-ls377
   - name: lscr.io/linuxserver/lidarr
-    newTag: 3.1.0.4875-ls30
+    newTag: 3.1.6.5079-ls53
   - name: lscr.io/linuxserver/jackett
-    newTag: v0.24.2045-ls428
+    newTag: v0.25.221-ls71
   - name: lscr.io/linuxserver/prowlarr
-    newTag: 2.4.0.5397-ls149
+    newTag: 3.1.0.5799-ls173
   - name: haugene/transmission-openvpn
-    newTag: 5.4.1
+    newTag: 5.5.2
   - name: golift/notifiarr
-    newTag: 0.9.5
+    newTag: 0.10.1
   - name: lscr.io/linuxserver/lazylibrarian
     newTag: d58c5eab-ls299
   - name: ghcr.io/cleanuparr/cleanuparr
-    newTag: 2.9.13
+    newTag: 2.11.3
 
 resources:
   - namespace.yaml
